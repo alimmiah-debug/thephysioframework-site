@@ -1,0 +1,656 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>The Physio Framework | AI front desk for UK private physiotherapy clinics</title>
+  <meta name="description" content="A done-for-you AI front desk for UK private physiotherapy clinics. It answers calls, texts back missed calls, books appointments and sends reminders and review requests, while you treat patients.">
+  <meta name="theme-color" content="#0B2226">
+  <link rel="canonical" href="https://thephysioframework.com/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="The Physio Framework | AI front desk for UK physiotherapy clinics">
+  <meta property="og:description" content="Your hands stay on the patient. The phone still gets answered.">
+  <meta property="og:url" content="https://thephysioframework.com/">
+  <meta property="og:image" content="https://thephysioframework.com/assets/primary-light-warm-stone-1024.png">
+  <meta property="og:locale" content="en_GB">
+  <link rel="icon" type="image/svg+xml" href="assets/icon-dark-spruce.svg">
+  <link rel="apple-touch-icon" href="assets/icon-dark-spruce-512.png">
+
+  <link rel="preload" href="assets/fonts/plus-jakarta-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/dm-sans-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/fonts/fonts.css">
+  <link rel="stylesheet" href="styles.css">
+
+  <script>
+    /* Motion gate. Content is only hidden for reveal when motion is allowed,
+       and a timer plus a CSS failsafe always bring it back if motion.js never runs. */
+    (function () {
+      var d = document.documentElement;
+      d.classList.add('js');
+      if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+      d.classList.add('motion-pending');
+      setTimeout(function () { d.classList.remove('motion-pending'); }, 2600);
+    })();
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" data-header>
+    <div class="wrap site-header__inner">
+      <a class="brand" href="#top" aria-label="The Physio Framework, back to top">
+        <img class="brand__logo brand__logo--dark" src="assets/primary-dark-transparent.svg" alt="The Physio Framework" width="184" height="59">
+        <img class="brand__logo brand__logo--light" src="assets/primary-light-transparent.svg" alt="" width="184" height="59" aria-hidden="true">
+      </a>
+
+      <nav class="nav" aria-label="Main">
+        <ul class="nav__list">
+          <li><a href="#problem">The problem</a></li>
+          <li><a href="#how">How it works</a></li>
+          <li><a href="#features">Features</a></li>
+          <li><a href="#pricing">Pricing</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </nav>
+
+      <a class="btn btn--primary btn--sm site-header__cta" href="#book">Book a free clinic audit</a>
+
+      <button class="menu-btn" type="button" aria-expanded="false" aria-controls="drawer" data-menu-btn>
+        <span class="menu-btn__lines" aria-hidden="true"><i></i><i></i></span>
+        <span class="sr-only">Open menu</span>
+      </button>
+    </div>
+    <div class="progress" aria-hidden="true"><i data-progress></i></div>
+  </header>
+
+  <!-- Mobile drawer -->
+  <div class="drawer" id="drawer" data-drawer hidden>
+    <div class="drawer__panel" role="dialog" aria-modal="true" aria-label="Menu">
+      <ul class="drawer__list">
+        <li><a href="#problem">The problem</a></li>
+        <li><a href="#how">How it works</a></li>
+        <li><a href="#features">Features</a></li>
+        <li><a href="#who">Who it's for</a></li>
+        <li><a href="#pricing">Pricing</a></li>
+        <li><a href="#faq">FAQ</a></li>
+      </ul>
+      <a class="btn btn--primary btn--block" href="#book">Book a free clinic audit</a>
+      <p class="drawer__note">Free, 15 minutes, no obligation.</p>
+    </div>
+  </div>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top" data-theme="dark" aria-labelledby="hero-title">
+      <canvas class="hero__canvas" data-figures aria-hidden="true"></canvas>
+      <div class="hero__veil" aria-hidden="true"></div>
+
+      <div class="wrap hero__grid">
+        <div class="hero__copy">
+          <p class="hero__kicker" data-reveal style="--d:.05s">AI front desk for UK private physiotherapy clinics</p>
+          <h1 id="hero-title" class="hero__title">
+            <span class="line" data-reveal style="--d:.12s">Your hands stay on the patient.</span>
+            <span class="line" data-reveal style="--d:.26s">The phone still gets answered.</span>
+          </h1>
+          <p class="hero__lead" data-reveal style="--d:.4s">We set up and run an AI front desk for your clinic. It answers calls, texts back the ones you miss, books appointments, and sends reminders and review requests. Nobody waits for your next gap between patients.</p>
+          <div class="hero__ctas" data-reveal style="--d:.52s">
+            <a class="btn btn--primary" href="#book">Book a free clinic audit</a>
+            <a class="btn btn--ghost" href="#how">See how it works</a>
+          </div>
+          <ul class="hero__facts" data-reveal style="--d:.64s">
+            <li>Always says it's an AI assistant</li>
+            <li>Never gives clinical advice</li>
+            <li>Your clinic stays in control of patient data</li>
+          </ul>
+        </div>
+
+        <!-- Live-feeling front desk preview -->
+        <div class="hero__desk" data-reveal style="--d:.35s">
+          <article class="desk" data-desk aria-label="Illustrated example: a call missed during a treatment session becomes a booked appointment">
+            <header class="desk__bar">
+              <span class="desk__pulse" aria-hidden="true"></span>
+              <span class="desk__title">Front desk</span>
+              <span class="desk__tag">Illustration</span>
+            </header>
+
+            <div class="desk__room">
+              <div class="desk__room-row">
+                <span>Treatment room 1</span>
+                <span class="mono" data-desk-clock>10:14</span>
+              </div>
+              <div class="desk__meter" aria-hidden="true"><i data-desk-meter></i></div>
+              <p class="desk__room-note">Physio in session until 10:45</p>
+            </div>
+
+            <ol class="desk__feed">
+              <li class="ev ev--call" data-ev>
+                <span class="ev__time mono">10:14</span>
+                <div class="ev__body"><b>Incoming call</b><span>Rings out. The physio is with a patient.</span></div>
+                <span class="ev__status">Missed</span>
+              </li>
+              <li class="ev ev--out" data-ev>
+                <span class="ev__time mono">10:14</span>
+                <div class="bubble bubble--out"><small>Text sent automatically</small>Hi, this is the AI assistant for Northgate Physio. Sorry we missed your call, the team is with patients. Would you like to book an appointment? Just reply here.</div>
+              </li>
+              <li class="ev ev--in" data-ev>
+                <span class="ev__time mono">10:16</span>
+                <div class="bubble bubble--in">Yes please. Thursday after work if possible?</div>
+              </li>
+              <li class="ev ev--out" data-ev>
+                <span class="ev__time mono">10:16</span>
+                <div class="bubble bubble--out">Thursday 17:30 or 18:15 are free. Which would you prefer?</div>
+              </li>
+              <li class="ev ev--in" data-ev>
+                <span class="ev__time mono">10:17</span>
+                <div class="bubble bubble--in">17:30 please</div>
+              </li>
+              <li class="ev ev--booked" data-ev>
+                <span class="ev__time mono">10:17</span>
+                <div class="ev__body"><b>Booked: new patient appointment</b><span>Thu 17:30. Added to the diary. Reminder scheduled.</span></div>
+                <span class="ev__check" aria-hidden="true"><svg viewBox="0 0 20 20"><path d="M5 10.5l3.2 3.2L15 7" /></svg></span>
+              </li>
+            </ol>
+            <ol class="desk__stages" data-desk-stages aria-hidden="true">
+              <li class="is-done">Missed</li>
+              <li class="is-done">Auto-text</li>
+              <li class="is-done">Reply</li>
+              <li class="is-done">Booked</li>
+            </ol>
+            <p class="desk__foot">Northgate Physio is a made-up example clinic.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ THE PROBLEM ============ -->
+    <section class="section section--stone" id="problem" data-theme="light" aria-labelledby="problem-title">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <h2 id="problem-title">The phone rings while you're mid-treatment.</h2>
+          <p>You can't stop a session to answer it. So the call rings out, and the person on the other end decides what to do next. Some leave a message. Some ring back later. Some try the next clinic on the list.</p>
+        </div>
+
+        <!-- Scroll-driven session timeline -->
+        <div class="session" data-session>
+          <div class="session__head">
+            <div>
+              <p class="session__label">One 45-minute session</p>
+              <p class="session__sub">An illustrative morning. The times are examples.</p>
+            </div>
+            <p class="session__clock mono" aria-hidden="true"><span data-session-clock>10:00</span></p>
+          </div>
+
+          <div class="session__track" aria-hidden="true">
+            <div class="session__rail"><i data-session-fill></i></div>
+            <span class="session__head-dot" data-session-dot></span>
+            <span class="session__tick session__tick--start" style="--at:0%">10:00</span>
+            <span class="session__tick session__tick--end" style="--at:100%">10:45</span>
+          </div>
+
+          <ol class="session__calls">
+            <li class="call" style="--at:18%" data-call="0.18">
+              <span class="call__time mono">10:08</span>
+              <span class="call__what">A new enquiry calls about booking a first appointment</span>
+            </li>
+            <li class="call" style="--at:47%" data-call="0.47">
+              <span class="call__time mono">10:21</span>
+              <span class="call__what">A current patient needs to move Friday's appointment</span>
+            </li>
+            <li class="call" style="--at:80%" data-call="0.80">
+              <span class="call__time mono">10:36</span>
+              <span class="call__what">Someone asks if you see running injuries</span>
+            </li>
+          </ol>
+        </div>
+
+        <!-- Before / after flow -->
+        <div class="flows">
+          <div class="flow flow--before" data-reveal>
+            <h3 class="flow__title">Today</h3>
+            <ol class="flow__steps">
+              <li>Phone rings</li>
+              <li>Physio is mid-treatment</li>
+              <li>Rings out to voicemail</li>
+              <li class="is-end">Caller may try another clinic</li>
+            </ol>
+          </div>
+          <div class="flow flow--after" data-reveal style="--d:.12s">
+            <h3 class="flow__title">With The Physio Framework</h3>
+            <ol class="flow__steps">
+              <li>Phone rings</li>
+              <li>AI assistant answers, or texts back in seconds</li>
+              <li>Caller books, or leaves clear details</li>
+              <li class="is-end">Your team sees everything between sessions</li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ HOW IT WORKS ============ -->
+    <section class="section section--white" id="how" data-theme="light" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <h2 id="how-title">How it works, in three steps.</h2>
+          <p>From the first ring to the review request after the visit. You set the rules once, and the system follows them every time.</p>
+        </div>
+
+        <div class="steps" data-steps>
+          <svg class="steps__svg" aria-hidden="true" focusable="false">
+            <defs>
+              <linearGradient id="stepGrad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#0D3B3E"/>
+                <stop offset=".55" stop-color="#1A7F7A"/>
+                <stop offset="1" stop-color="#52B7A8"/>
+              </linearGradient>
+            </defs>
+            <path class="steps__base" data-steps-base></path>
+            <path class="steps__draw" data-steps-draw></path>
+          </svg>
+
+          <ol class="steps__list">
+            <li class="step" data-step>
+              <span class="step__node" data-step-node aria-hidden="true">1</span>
+              <div class="step__card">
+                <h3>Call answered, or missed call texted back in seconds</h3>
+                <p>When you can't pick up, the AI assistant answers. If a call is missed, a polite text goes out straight away so the conversation stays open.</p>
+                <ul class="ticks">
+                  <li>Works with your existing clinic number</li>
+                  <li>Introduces itself as an AI assistant</li>
+                </ul>
+              </div>
+            </li>
+            <li class="step" data-step>
+              <span class="step__node" data-step-node aria-hidden="true">2</span>
+              <div class="step__card">
+                <h3>The AI receptionist answers questions and guides booking</h3>
+                <p>It answers the everyday questions you approve, such as prices, opening hours, parking and what to bring, then helps the caller book a time.</p>
+                <ul class="ticks">
+                  <li>Only uses answers you've signed off</li>
+                  <li>Clinical questions go to your team</li>
+                </ul>
+              </div>
+            </li>
+            <li class="step" data-step>
+              <span class="step__node" data-step-node aria-hidden="true">3</span>
+              <div class="step__card">
+                <h3>Automatic reminders and post-visit review requests</h3>
+                <p>Patients get reminders before their appointment with an easy way to reschedule. After the visit, they get a polite invitation to leave a Google review.</p>
+                <ul class="ticks">
+                  <li>Timings set to suit your clinic</li>
+                  <li>Review requests go to every patient, not just the happy ones</li>
+                </ul>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FEATURES (BENTO) ============ -->
+    <section class="section section--ink" id="features" data-theme="dark" aria-labelledby="features-title">
+      <div class="wrap">
+        <div class="sec-head sec-head--dark" data-reveal>
+          <h2 id="features-title">Everything a good front desk does, without the gaps.</h2>
+          <p>Built and run for you on GoHighLevel, alongside the practice software you already use.</p>
+        </div>
+
+        <div class="bento">
+          <!-- 1. Call answering -->
+          <article class="tile tile--a" data-live>
+            <div class="tile__visual viz-calls" aria-hidden="true">
+              <div class="viz-calls__ring">
+                <svg viewBox="0 0 120 120">
+                  <circle class="ring-base" cx="60" cy="60" r="50"/>
+                  <circle class="ring-sweep" cx="60" cy="60" r="50"/>
+                </svg>
+                <span class="viz-calls__time mono">21:47</span>
+              </div>
+              <div class="viz-calls__wave">
+                <i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+              </div>
+              <span class="viz-calls__label mono">Answering, after hours</span>
+            </div>
+            <h3>24/7 AI call answering</h3>
+            <p>Calls are answered in the evening, at weekends and while you're treating. The assistant can take details, answer approved questions and help people book.</p>
+          </article>
+
+          <!-- 2. Missed-call text-back -->
+          <article class="tile tile--b" data-live>
+            <div class="tile__visual viz-text" aria-hidden="true">
+              <div class="viz-text__call"><span class="dot-terra"></span>Missed call<span class="mono">10:14</span></div>
+              <div class="viz-text__bubble">Sorry we missed your call. Would you like to book? Just reply here.</div>
+              <div class="viz-text__typing"><i></i><i></i><i></i></div>
+            </div>
+            <h3>Instant missed-call text-back</h3>
+            <p>If a call does go unanswered, the caller gets a friendly text within seconds, so they have a simple way to carry on.</p>
+          </article>
+
+          <!-- 3. Calendar booking -->
+          <article class="tile tile--c" data-live>
+            <div class="tile__visual viz-cal" aria-hidden="true">
+              <div class="viz-cal__days mono"><span>Mon</span><span>Tue</span><span>Wed</span><span>Thu</span><span>Fri</span></div>
+              <div class="viz-cal__grid">
+                <i class="t"></i><i></i><i class="t"></i><i></i><i class="t"></i>
+                <i></i><i class="t"></i><i></i><i class="t"></i><i></i>
+                <i class="t"></i><i></i><i class="t"></i><i class="pick"></i><i class="t"></i>
+                <i></i><i class="t"></i><i></i><i></i><i class="t"></i>
+              </div>
+              <span class="viz-cal__label mono">Thu 17:30 booked</span>
+            </div>
+            <h3>Calendar booking and SMS hand-off</h3>
+            <p>Books straight into your diary where your software allows it, or sends your own booking link by text and hands over to your team.</p>
+          </article>
+
+          <!-- 4. Reminders -->
+          <article class="tile tile--d" data-live>
+            <div class="tile__visual viz-remind" aria-hidden="true">
+              <div class="viz-remind__line"><i class="viz-remind__pulse"></i></div>
+              <ol class="viz-remind__marks mono">
+                <li>Booked</li>
+                <li>Reminder</li>
+                <li>Reminder</li>
+                <li>Visit</li>
+              </ol>
+            </div>
+            <h3>Appointment reminders</h3>
+            <p>Text and email reminders at the times you choose, each with an easy way to reschedule, so a slot can go to someone else.</p>
+          </article>
+
+          <!-- 5. Reviews -->
+          <article class="tile tile--e" data-live>
+            <div class="tile__visual viz-review" aria-hidden="true">
+              <div class="viz-review__msg">Thanks for visiting today. If you have a moment, we'd be grateful for a Google review.</div>
+              <div class="viz-review__stars">
+                <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"/></svg>
+                <svg viewBox="0 0 24 24"><path d="M12 3.5l2.6 5.3 5.9.9-4.2 4.1 1 5.8L12 16.9l-5.3 2.7 1-5.8-4.2-4.1 5.9-.9z"/></svg>
+              </div>
+            </div>
+            <h3>Post-visit Google review requests</h3>
+            <p>A polite request after each visit, sent to every patient in the same way. No filtering out unhappy patients, in line with Google's rules.</p>
+          </article>
+
+          <!-- 6. Guardrails -->
+          <article class="tile tile--f" data-live>
+            <div class="tile__split">
+              <div>
+                <h3>UK GDPR and clinical-safety guardrails</h3>
+                <p>The assistant handles admin and booking only. It has firm rules about what it must never do.</p>
+                <ul class="ticks ticks--dark">
+                  <li>Says it's an AI assistant at the start of every conversation</li>
+                  <li>Never diagnoses, triages or gives clinical advice</li>
+                  <li>Urgent symptoms go straight to NHS 111, 999 or your clinic's own protocol</li>
+                  <li>Your clinic stays the data controller, under a written data processing agreement</li>
+                </ul>
+              </div>
+              <div class="viz-route" aria-hidden="true">
+                <svg viewBox="0 0 360 230" class="viz-route__svg">
+                  <path class="route-path" id="r-main" d="M20 115 H130"/>
+                  <path class="route-path" d="M130 115 C 170 115, 170 40, 210 40 H 245"/>
+                  <path class="route-path" d="M130 115 H 245"/>
+                  <path class="route-path route-path--urgent" d="M130 115 C 170 115, 170 190, 210 190 H 245"/>
+                  <circle class="route-dot" r="5"><animateMotion dur="5.5s" repeatCount="indefinite" path="M20 115 H130 C 170 115, 170 40, 210 40 H 245"/></circle>
+                  <circle class="route-dot route-dot--b" r="5"><animateMotion dur="5.5s" begin="1.8s" repeatCount="indefinite" path="M20 115 H245"/></circle>
+                  <circle class="route-dot route-dot--c" r="5"><animateMotion dur="5.5s" begin="3.6s" repeatCount="indefinite" path="M20 115 H130 C 170 115, 170 190, 210 190 H 245"/></circle>
+                  <circle class="route-hub" cx="130" cy="115" r="9"/>
+                </svg>
+                <span class="route-label route-label--in">Message in</span>
+                <span class="route-label route-label--a">Booking and admin: assistant helps</span>
+                <span class="route-label route-label--b">Clinical question: passed to your team</span>
+                <span class="route-label route-label--c">Urgent symptoms: NHS 111, 999 or clinic protocol</span>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ WHO IT'S FOR ============ -->
+    <section class="section section--stone" id="who" data-theme="light" aria-labelledby="who-title">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <h2 id="who-title">Made for small, hands-on clinics.</h2>
+          <p>Clinics where the people answering the phone are often the same people treating patients.</p>
+        </div>
+
+        <div class="fit">
+          <div class="fit__col fit__col--yes" data-reveal>
+            <h3>A good fit if you are</h3>
+            <ul class="ticks">
+              <li>An independent private physiotherapy clinic in the UK</li>
+              <li>A sports injury or MSK clinic</li>
+              <li>A team of roughly 1 to 10 clinicians, with one site or a few</li>
+              <li>Often too busy treating to answer every call</li>
+              <li>Using software such as Cliniko, Jane or TM3, or happy to share a booking link</li>
+            </ul>
+          </div>
+          <div class="fit__col fit__col--no" data-reveal style="--d:.12s">
+            <h3>Not a fit if</h3>
+            <ul class="crosses">
+              <li>You want an AI to triage patients or give clinical advice</li>
+              <li>You'd rather patients didn't know they're speaking to an AI</li>
+              <li>You're an NHS service, or a large group with its own call centre</li>
+              <li>You're looking for guaranteed revenue figures. We don't promise those.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ PRICING ============ -->
+    <section class="section section--white" id="pricing" data-theme="light" aria-labelledby="pricing-title">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <h2 id="pricing-title">Simple, fixed monthly pricing.</h2>
+          <p>We're finalising our standard prices. Your free audit ends with an exact written quote for your clinic, so you know the full cost before anything starts.</p>
+        </div>
+
+        <div class="pricing">
+          <article class="plan plan--main" data-reveal>
+            <h3>One fixed monthly fee</h3>
+            <p>Agreed in writing before we begin. Tailored to whether you run a single site or several.</p>
+            <ul class="pills">
+              <li>No revenue share</li>
+              <li>No commission on bookings</li>
+              <li>Any split payments are interest-free, with a fixed total</li>
+            </ul>
+            <div class="plan__cols">
+              <div>
+                <h4>Included in setup</h4>
+                <ul class="ticks">
+                  <li>GoHighLevel account built and configured for your clinic</li>
+                  <li>AI assistant trained on your FAQs, prices and policies. You approve every answer.</li>
+                  <li>Missed-call text-back and call forwarding from your existing number</li>
+                  <li>Booking flow into your diary, or your booking link</li>
+                  <li>Reminder and review-request messages</li>
+                  <li>Testing with your team before anything goes live</li>
+                </ul>
+              </div>
+              <div>
+                <h4>Ongoing support</h4>
+                <ul class="ticks">
+                  <li>Monitoring, fixes and updates</li>
+                  <li>Answers updated when your prices or hours change</li>
+                  <li>A short, plain-English monthly report</li>
+                  <li>Phone and text usage costs explained upfront in your quote</li>
+                </ul>
+              </div>
+            </div>
+            <a class="btn btn--primary" href="#book">Book a free clinic audit</a>
+          </article>
+
+          <article class="plan plan--pilot" data-reveal style="--d:.12s">
+            <h3>Pilot clinic spots</h3>
+            <p>We're working with a small number of pilot clinics while we refine the service. Pilot clinics get closer support and help shape what we build, in return for honest feedback.</p>
+            <p>The number of places depends on how many clinics we can support well at once. We'll tell you straight on your audit whether there's room.</p>
+            <div class="pilot-how">
+              <h4>How a pilot works</h4>
+              <ul class="ticks ticks--dark">
+                <li><b>Hands-on setup with your team</b><span>We build and test it alongside you, not just hand it over.</span></li>
+                <li><b>Closer check-ins while we refine</b><span>We adjust answers, messages and timings as we learn what suits your clinic.</span></li>
+                <li><b>Honest feedback, no lock-in</b><span>Tell us what works and what doesn't. You're not tied in.</span></li>
+              </ul>
+            </div>
+            <a class="btn btn--outline" href="#book">Ask about a pilot spot</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section section--stone" id="faq" data-theme="light" aria-labelledby="faq-title">
+      <div class="wrap faq-layout">
+        <div class="sec-head" data-reveal>
+          <h2 id="faq-title">Questions clinic owners ask us.</h2>
+          <p>Anything else, bring it to your free audit.</p>
+        </div>
+
+        <div class="faq" data-faq>
+          <details>
+            <summary><span>Will the AI ever give clinical or medical advice?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>No. It handles admin and booking only. If someone asks a clinical question, it says a clinician will get back to them and passes the message to your team. If someone describes urgent symptoms, it directs them to NHS 111 or 999, or follows your clinic's own protocol.</p></div>
+          </details>
+          <details>
+            <summary><span>Will patients know they're talking to an AI?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. The assistant introduces itself as an AI assistant for your clinic at the start of every call and text conversation. It never pretends to be a person, and callers can ask to speak to your team.</p></div>
+          </details>
+          <details>
+            <summary><span>How does this fit with UK GDPR?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Your clinic stays the data controller and we act as your data processor, under a written data processing agreement. Messages are kept to admin and booking details and avoid health information. We review data and storage settings with you before go-live. You stay responsible for your own compliance, so we recommend checking the setup with your data protection adviser.</p></div>
+          </details>
+          <details>
+            <summary><span>What about PECR and marketing texts?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Replies to someone who contacted you, and appointment reminders, are service messages. Marketing messages, such as inviting past patients back, only go to people who have agreed to hear from you, and each one includes a simple way to opt out.</p></div>
+          </details>
+          <details>
+            <summary><span>Does it work with Cliniko, Jane or TM3?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>It works alongside them. Your practice software stays the home for clinical notes, records and invoicing. Depending on your software, bookings either go straight into your diary or the assistant sends your existing online booking link and hands over to your team. We confirm which applies to your clinic during the audit.</p></div>
+          </details>
+          <details>
+            <summary><span>Can we keep our existing phone number?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>Yes. Usually we set up call forwarding from your current number, for example when a call isn't answered after a few rings, or outside opening hours. Patients keep calling the number they already know.</p></div>
+          </details>
+          <details>
+            <summary><span>How long does setup take?</span><span class="faq__icon" aria-hidden="true"></span></summary>
+            <div class="faq__body"><p>It depends on your phone setup, your software and how quickly we can agree the assistant's answers with you. We'll give you a realistic timeline in writing after your audit, and nothing goes live until you've tested it and are happy.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ BOOKING ============ -->
+    <section class="section section--spruce" id="book" data-theme="dark" aria-labelledby="book-title">
+      <div class="wrap book">
+        <div class="book__copy" data-reveal>
+          <h2 id="book-title">Book your free 15&#8209;minute clinic audit.</h2>
+          <p>We'll look at how your clinic handles calls, missed calls, bookings and reminders today, and show you where an AI front desk would help and where it wouldn't.</p>
+          <ul class="ticks ticks--dark">
+            <li>Free, with no obligation</li>
+            <li>An exact written quote if you'd like one</li>
+            <li>Honest advice, including if it's not right for you</li>
+          </ul>
+        </div>
+
+        <form class="form" data-form novalidate data-reveal style="--d:.12s" aria-describedby="form-note">
+          <p class="form__notice" id="form-note"><strong>Preview only.</strong> This form is a placeholder and is not connected yet. It will be linked to GoHighLevel before the site goes live, so nothing you enter here is sent.</p>
+
+          <div class="form__grid">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-clinic">Clinic name</label>
+              <input id="f-clinic" name="clinic" type="text" autocomplete="organization" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Email</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone</label>
+              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
+            </div>
+            <div class="field field--full">
+              <label for="f-software">Practice software</label>
+              <div class="select">
+                <select id="f-software" name="software">
+                  <option value="">Choose one</option>
+                  <option>Cliniko</option>
+                  <option>Jane</option>
+                  <option>TM3</option>
+                  <option>Nookal</option>
+                  <option>WriteUpp</option>
+                  <option>Pabau</option>
+                  <option>Other</option>
+                  <option>None yet</option>
+                </select>
+              </div>
+            </div>
+            <div class="field field--full">
+              <label for="f-notes">Notes <span class="field__opt">(optional)</span></label>
+              <textarea id="f-notes" name="notes" rows="4" placeholder="For example, how many clinicians you have, or the best time to talk."></textarea>
+            </div>
+          </div>
+
+          <button class="btn btn--primary btn--block" type="submit">Book a free clinic audit</button>
+          <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          <p class="form__small">We'll only use your details to arrange your audit. See our <a href="privacy.html">Privacy Notice</a>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="footer" data-theme="dark">
+    <div class="wrap">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <img src="assets/primary-dark-transparent.svg" alt="The Physio Framework" width="220" height="71">
+          <p>An AI front desk for UK private physiotherapy clinics. Admin and booking only. No clinical advice.</p>
+          <p class="footer__domain mono">thephysioframework.com</p>
+        </div>
+        <nav class="footer__links" aria-label="Footer">
+          <h2 class="footer__h">Explore</h2>
+          <ul>
+            <li><a href="#problem">The problem</a></li>
+            <li><a href="#how">How it works</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#who">Who it's for</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__links" aria-label="More">
+          <h2 class="footer__h">More</h2>
+          <ul>
+            <li><a href="#pricing">Pricing</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#book">Book a free clinic audit</a></li>
+          </ul>
+        </nav>
+        <nav class="footer__links" aria-label="Legal">
+          <h2 class="footer__h">Legal</h2>
+          <ul>
+            <li><a href="privacy.html">Privacy Notice</a></li>
+            <li><a href="cookies.html">Cookie Notice</a></li>
+          </ul>
+        </nav>
+      </div>
+      <div class="footer__base">
+        <p>&copy; <span data-year>2026</span> The Physio Framework. The Physio Framework is a trading name.</p>
+        <p>Built on GoHighLevel. Not affiliated with the NHS.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Motion libraries (optional). The page is fully usable without them. -->
+  <script src="assets/js/gsap.min.js" defer></script>
+  <script src="assets/js/ScrollTrigger.min.js" defer></script>
+  <script src="assets/js/lenis.min.js" defer></script>
+  <script src="motion.js" defer></script>
+</body>
+</html>
