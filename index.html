@@ -569,6 +569,83 @@
       </div>
     </section>
 
+    <!-- ============ CALCULATOR ============ -->
+    <section class="section section--white" id="calculator" data-theme="light" aria-labelledby="calc-title">
+      <div class="wrap">
+        <div class="sec-head">
+          <h2 id="calc-title">What empty slots and missed calls could be costing you</h2>
+          <p>Enter your own numbers to see a rough estimate of what missed calls and no-shows could be costing your clinic. It uses only the figures you type in.</p>
+        </div>
+
+        <div class="calc-layout">
+          <form class="calc-form" id="calc-form" novalidate>
+            <div class="calc-field">
+              <label for="calc-missed">Missed calls per week</label>
+              <input type="number" id="calc-missed" name="missed" min="0" max="100000" step="any" inputmode="decimal" aria-describedby="calc-missed-hint">
+              <p class="calc-hint" id="calc-missed-hint"></p>
+            </div>
+            <div class="calc-field">
+              <label for="calc-rate">Callers who'd normally book (%)</label>
+              <input type="number" id="calc-rate" name="rate" min="0" max="100" step="any" inputmode="decimal" value="50" aria-describedby="calc-rate-note calc-rate-hint">
+              <p class="calc-note" id="calc-rate-note">We've put 50% as a starting point. Change it to your own figure.</p>
+              <p class="calc-hint" id="calc-rate-hint"></p>
+            </div>
+            <div class="calc-field">
+              <label for="calc-noshow">No-shows per week</label>
+              <input type="number" id="calc-noshow" name="noshow" min="0" max="100000" step="any" inputmode="decimal" aria-describedby="calc-noshow-hint">
+              <p class="calc-hint" id="calc-noshow-hint"></p>
+            </div>
+            <div class="calc-field">
+              <label for="calc-value">Average value of a patient or appointment (&pound;)</label>
+              <input type="number" id="calc-value" name="value" min="0" max="100000" step="any" inputmode="decimal" aria-describedby="calc-value-hint">
+              <p class="calc-hint" id="calc-value-hint"></p>
+            </div>
+            <button type="button" class="calc-clear" id="calc-clear">Clear</button>
+          </form>
+
+          <div class="calc-results">
+            <h3 class="calc-results__title">Your estimate</h3>
+            <div class="calc-table-wrap" aria-live="polite" aria-atomic="true">
+              <table class="calc-table">
+                <caption class="sr-only">Estimated cost, per month and per year</caption>
+                <thead>
+                  <tr>
+                    <th scope="col"><span class="sr-only">Source</span></th>
+                    <th scope="col">Monthly</th>
+                    <th scope="col">Yearly</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <th scope="row">Missed calls</th>
+                    <td id="calc-out-missed-m">&pound;0</td>
+                    <td id="calc-out-missed-y">&pound;0</td>
+                  </tr>
+                  <tr>
+                    <th scope="row">No-shows</th>
+                    <td id="calc-out-noshow-m">&pound;0</td>
+                    <td id="calc-out-noshow-y">&pound;0</td>
+                  </tr>
+                  <tr class="calc-table__total">
+                    <th scope="row">Total</th>
+                    <td id="calc-out-total-m">&pound;0</td>
+                    <td id="calc-out-total-y">&pound;0</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+            <p class="calc-method">Monthly figures use 52 &divide; 12 weeks per month. Yearly figures are the weekly estimate &times; 52.</p>
+            <p class="calc-disclaimer">This is an estimate based only on the numbers you enter. It is not a prediction or a guarantee, and it doesn't show what any service would save or recover.</p>
+            <p class="calc-privacy">The calculation happens in your browser. Nothing you type here is saved or sent anywhere.</p>
+          </div>
+        </div>
+
+        <div class="calc-cta">
+          <a class="btn btn--primary" href="#book">Book a free clinic audit</a>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ BOOKING ============ -->
     <section class="section section--spruce" id="book" data-theme="dark" aria-labelledby="book-title">
       <div class="wrap book">
@@ -660,5 +737,6 @@
   <script src="assets/js/ScrollTrigger.min.js" defer></script>
   <script src="assets/js/lenis.min.js" defer></script>
   <script src="motion.js" defer></script>
+  <script src="calculator.js" defer></script>
 </body>
 </html>
