@@ -207,6 +207,8 @@ html:not(.js) .menu-btn { display: none; }
 /* Failsafe: if motion.js never runs, content returns by itself */
 .motion-pending [data-reveal] { animation: failsafe 0s linear 2.4s forwards; }
 @keyframes failsafe { to { opacity: 1; transform: none; } }
+/* The booking form must never depend on the reveal animation */
+html .ghl-form { opacity: 1 !important; transform: none !important; visibility: visible !important; }
 
 /* ---------- Sections ---------- */
 .section { position: relative; padding: 88px 0; }
@@ -691,7 +693,7 @@ html:not(.js) .steps__list::before {
 /* GoHighLevel form embed: light card around the white form */
 .ghl-form { width: 100%; max-width: 100%; background: var(--white); color: var(--text); border-radius: var(--r-lg); padding: 10px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6); overflow: hidden; }
 @media (min-width: 720px) { .ghl-form { padding: 16px; } }
-.ghl-form__frame { width: 100%; max-width: 100%; min-height: 760px; }
+.ghl-form__frame { display: block; width: 100%; max-width: 100%; min-height: 760px; }
 .ghl-form__frame iframe { display: block; width: 100% !important; max-width: 100%; min-height: 760px; border: 0; border-radius: var(--r-sm); background: var(--white); }
 .ghl-form__fallback { margin: 12px 8px 0; font-size: .9375rem; color: var(--text); }
 .ghl-form__fallback a { color: var(--teal); text-underline-offset: 3px; overflow-wrap: anywhere; }
