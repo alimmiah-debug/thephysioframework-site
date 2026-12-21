@@ -566,31 +566,6 @@
     function refreshST() { if (hasST) window.ScrollTrigger.refresh(); onScroll(); }
   })();
 
-  // ---- Booking form placeholder -------------------------------------------
-  (function form() {
-    var f = $('[data-form]');
-    if (!f) return;
-    var status = $('[data-form-status]', f);
-    f.addEventListener('submit', function (e) {
-      e.preventDefault();
-      var bad = [];
-      ['name', 'clinic', 'email'].forEach(function (n) {
-        var input = f.elements[n];
-        var v = (input.value || '').trim();
-        var ok = n === 'email' ? /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v) : v.length > 0;
-        input.setAttribute('aria-invalid', ok ? 'false' : 'true');
-        if (!ok) bad.push(input);
-      });
-      status.classList.toggle('is-error', bad.length > 0);
-      if (bad.length) {
-        status.textContent = 'Please add your name, clinic name and a valid email address.';
-        bad[0].focus();
-        return;
-      }
-      status.textContent = 'Thanks. This form is a preview, so nothing was sent. The live version will connect to GoHighLevel.';
-    });
-  })();
-
   // ---- Small things --------------------------------------------------------
   var year = $('[data-year]');
   if (year) year.textContent = String(new Date().getFullYear());

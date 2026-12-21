@@ -8,11 +8,35 @@
   <meta name="theme-color" content="#0B2226">
   <link rel="canonical" href="https://thephysioframework.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="The Physio Framework | AI front desk for UK physiotherapy clinics">
-  <meta property="og:description" content="Your hands stay on the patient. The phone still gets answered.">
-  <meta property="og:url" content="https://thephysioframework.com/">
-  <meta property="og:image" content="https://thephysioframework.com/assets/primary-light-warm-stone-1024.png">
+  <meta property="og:site_name" content="The Physio Framework">
   <meta property="og:locale" content="en_GB">
+  <meta property="og:title" content="The Physio Framework | AI front desk for UK private physiotherapy clinics">
+  <meta property="og:description" content="A done-for-you AI front desk for UK private physiotherapy clinics. It answers calls, texts back missed calls, books appointments and sends reminders and review requests, while you treat patients.">
+  <meta property="og:url" content="https://thephysioframework.com/">
+  <meta property="og:image" content="https://thephysioframework.com/assets/og-image-1200x630.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Physio Framework logo with the line: AI front desk for UK private physiotherapy clinics">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="The Physio Framework | AI front desk for UK private physiotherapy clinics">
+  <meta name="twitter:description" content="A done-for-you AI front desk for UK private physiotherapy clinics. It answers calls, texts back missed calls, books appointments and sends reminders and review requests, while you treat patients.">
+  <meta name="twitter:image" content="https://thephysioframework.com/assets/og-image-1200x630.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "ProfessionalService",
+    "name": "The Physio Framework",
+    "url": "https://thephysioframework.com/",
+    "logo": "https://thephysioframework.com/assets/primary-light-warm-stone-1024.png",
+    "image": "https://thephysioframework.com/assets/og-image-1200x630.png",
+    "description": "A done-for-you AI front desk for UK private physiotherapy clinics. It answers calls, texts back missed calls, books appointments and sends reminders and review requests, while you treat patients.",
+    "email": "alim.miah@thephysioframework.com",
+    "areaServed": { "@type": "Country", "name": "GB" },
+    "founder": { "@type": "Person", "name": "Alim Miah" },
+    "parentOrganization": { "@type": "Organization", "name": "The Elevate Framework Ltd" },
+    "audience": { "@type": "BusinessAudience", "name": "UK private physiotherapy clinics" }
+  }
+  </script>
   <link rel="icon" type="image/svg+xml" href="assets/icon-dark-spruce.svg">
   <link rel="apple-touch-icon" href="assets/icon-dark-spruce-512.png">
 
@@ -49,8 +73,9 @@
           <li><a href="#problem">The problem</a></li>
           <li><a href="#how">How it works</a></li>
           <li><a href="#features">Features</a></li>
+          <li><a href="services.html">Services</a></li>
           <li><a href="#pricing">Pricing</a></li>
-          <li><a href="#faq">FAQ</a></li>
+          <li><a href="faq.html">FAQ</a></li>
         </ul>
       </nav>
 
@@ -72,8 +97,9 @@
         <li><a href="#how">How it works</a></li>
         <li><a href="#features">Features</a></li>
         <li><a href="#who">Who it's for</a></li>
+        <li><a href="services.html">Services</a></li>
         <li><a href="#pricing">Pricing</a></li>
-        <li><a href="#faq">FAQ</a></li>
+        <li><a href="faq.html">FAQ</a></li>
       </ul>
       <a class="btn btn--primary btn--block" href="#book">Book a free clinic audit</a>
       <p class="drawer__note">Free, 15 minutes, no obligation.</p>
@@ -106,7 +132,7 @@
           </ul>
         </div>
 
-        <!-- Live-feeling front desk preview -->
+        <!-- Live-feeling front desk illustration -->
         <div class="hero__desk" data-reveal style="--d:.35s">
           <article class="desk" data-desk aria-label="Illustrated example: a call missed during a treatment session becomes a booked appointment">
             <header class="desk__bar">
@@ -556,52 +582,32 @@
           </ul>
         </div>
 
-        <form class="form" data-form novalidate data-reveal style="--d:.12s" aria-describedby="form-note">
-          <p class="form__notice" id="form-note"><strong>Preview only.</strong> This form is a placeholder and is not connected yet. It will be linked to GoHighLevel before the site goes live, so nothing you enter here is sent.</p>
-
-          <div class="form__grid">
-            <div class="field">
-              <label for="f-name">Your name</label>
-              <input id="f-name" name="name" type="text" autocomplete="name" required>
-            </div>
-            <div class="field">
-              <label for="f-clinic">Clinic name</label>
-              <input id="f-clinic" name="clinic" type="text" autocomplete="organization" required>
-            </div>
-            <div class="field">
-              <label for="f-email">Email</label>
-              <input id="f-email" name="email" type="email" autocomplete="email" required>
-            </div>
-            <div class="field">
-              <label for="f-phone">Phone</label>
-              <input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel">
-            </div>
-            <div class="field field--full">
-              <label for="f-software">Practice software</label>
-              <div class="select">
-                <select id="f-software" name="software">
-                  <option value="">Choose one</option>
-                  <option>Cliniko</option>
-                  <option>Jane</option>
-                  <option>TM3</option>
-                  <option>Nookal</option>
-                  <option>WriteUpp</option>
-                  <option>Pabau</option>
-                  <option>Other</option>
-                  <option>None yet</option>
-                </select>
-              </div>
-            </div>
-            <div class="field field--full">
-              <label for="f-notes">Notes <span class="field__opt">(optional)</span></label>
-              <textarea id="f-notes" name="notes" rows="4" placeholder="For example, how many clinicians you have, or the best time to talk."></textarea>
-            </div>
+        <div class="ghl-form" data-reveal style="--d:.12s">
+          <div class="ghl-form__frame">
+            <iframe
+              src="https://api.leadconnectorhq.com/widget/form/2dSzlgaCX0Ii5nRp2kTX"
+              style="width:100%;height:100%;border:none;border-radius:12px"
+              id="inline-2dSzlgaCX0Ii5nRp2kTX"
+              data-layout="{'id':'INLINE'}"
+              data-trigger-type="alwaysShow"
+              data-trigger-value=""
+              data-activation-type="alwaysActivated"
+              data-activation-value=""
+              data-deactivation-type="neverDeactivate"
+              data-deactivation-value=""
+              data-form-name="PF - Free clinic audit request"
+              data-height="1100"
+              data-layout-iframe-id="inline-2dSzlgaCX0Ii5nRp2kTX"
+              data-form-id="2dSzlgaCX0Ii5nRp2kTX"
+              title="Free clinic audit request form"
+            ></iframe>
+            <script src="https://link.msgsndr.com/js/form_embed.js"></script>
           </div>
-
-          <button class="btn btn--primary btn--block" type="submit">Book a free clinic audit</button>
-          <p class="form__status" role="status" aria-live="polite" data-form-status></p>
+          <noscript>
+            <p class="ghl-form__fallback">If the form does not load, <a href="https://api.leadconnectorhq.com/widget/form/2dSzlgaCX0Ii5nRp2kTX" target="_blank" rel="noopener">open the audit request form in a new tab</a>, or email <a href="mailto:alim.miah@thephysioframework.com">alim.miah@thephysioframework.com</a>.</p>
+          </noscript>
           <p class="form__small">We'll only use your details to arrange your audit. See our <a href="privacy.html">Privacy Notice</a>.</p>
-        </form>
+        </div>
       </div>
     </section>
   </main>
@@ -614,6 +620,7 @@
           <img src="assets/primary-dark-transparent.svg" alt="The Physio Framework" width="220" height="71">
           <p>An AI front desk for UK private physiotherapy clinics. Admin and booking only. No clinical advice.</p>
           <p class="footer__domain mono">thephysioframework.com</p>
+          <p class="footer__email">Email: <a href="mailto:alim.miah@thephysioframework.com">alim.miah@thephysioframework.com</a></p>
         </div>
         <nav class="footer__links" aria-label="Footer">
           <h2 class="footer__h">Explore</h2>
@@ -622,13 +629,14 @@
             <li><a href="#how">How it works</a></li>
             <li><a href="#features">Features</a></li>
             <li><a href="#who">Who it's for</a></li>
+            <li><a href="services.html">Services</a></li>
           </ul>
         </nav>
         <nav class="footer__links" aria-label="More">
           <h2 class="footer__h">More</h2>
           <ul>
             <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#faq">FAQ</a></li>
+            <li><a href="faq.html">FAQ</a></li>
             <li><a href="#book">Book a free clinic audit</a></li>
           </ul>
         </nav>
