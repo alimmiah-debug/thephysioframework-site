@@ -688,6 +688,15 @@ html:not(.js) .steps__list::before {
 .form__status.is-error { color: #9B4A2F; }
 .form__small { font-size: .8125rem; color: var(--muted); }
 
+/* GoHighLevel form embed: light card around the white form */
+.ghl-form { width: 100%; max-width: 100%; background: var(--white); color: var(--text); border-radius: var(--r-lg); padding: 10px; box-shadow: 0 40px 80px -40px rgba(0,0,0,.6); overflow: hidden; }
+@media (min-width: 720px) { .ghl-form { padding: 16px; } }
+.ghl-form__frame { width: 100%; max-width: 100%; min-height: 760px; }
+.ghl-form__frame iframe { display: block; width: 100% !important; max-width: 100%; min-height: 760px; border: 0; border-radius: var(--r-sm); background: var(--white); }
+.ghl-form__fallback { margin: 12px 8px 0; font-size: .9375rem; color: var(--text); }
+.ghl-form__fallback a { color: var(--teal); text-underline-offset: 3px; overflow-wrap: anywhere; }
+.ghl-form .form__small { margin: 12px 8px 6px; }
+
 /* =========================================================
    FOOTER
    ========================================================= */
@@ -708,6 +717,18 @@ html:not(.js) .steps__list::before {
 .form__small a { color: var(--teal); text-underline-offset: 3px; }
 .form__small a:hover { color: var(--spruce); }
 .footer__links a[aria-current="page"] { color: var(--white); }
+.footer__email { margin-top: 6px; font-size: .9375rem; overflow-wrap: anywhere; }
+.footer__email a { color: #C5D5D4; text-underline-offset: 3px; }
+.footer__email a:hover { color: var(--white); }
+.nav__list a[aria-current="page"], .drawer__list a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+
+/* FAQ and services pages: reuse the legal layout and FAQ accordion */
+.legal .faq { margin-top: 20px; }
+.legal .faq + h2 { margin-top: 56px; }
+.legal .faq__body p { color: var(--muted); }
+.legal .legal-cta { margin-top: 56px; padding: 28px 24px; border-radius: var(--r-lg); background: var(--spruce); color: var(--on-dark); }
+.legal .legal-cta h2 { margin-top: 0; padding-top: 0; color: var(--stone); }
+.legal .legal-cta p { color: #C5D5D4; margin: 12px 0 20px; }
 
 /* =========================================================
    LEGAL PAGES (privacy.html, cookies.html)
