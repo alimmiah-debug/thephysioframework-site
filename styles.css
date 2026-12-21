@@ -156,6 +156,17 @@ html.lenis, html.lenis body { height: auto; }
   .site-header__cta { display: inline-flex; }
   .menu-btn { display: none; }
   .brand { width: 184px; height: 59px; }
+  .nav { flex-shrink: 0; }
+  .nav__list a { white-space: nowrap; }
+  .site-header__cta { white-space: nowrap; flex: 0 0 auto; }
+}
+
+/* Narrow desktop: tighten header spacing so everything stays on one line */
+@media (min-width: 980px) and (max-width: 1079px) {
+  .site-header__inner { gap: 12px; }
+  .nav__list a { padding: 10px 8px; }
+  .nav__list a::after { left: 8px; right: 8px; }
+  .site-header__cta { padding: 10px 14px; }
 }
 
 /* Without JavaScript: solid header, and no dead menu button */
