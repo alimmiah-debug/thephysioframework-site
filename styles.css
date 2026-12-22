@@ -620,7 +620,7 @@ html:not(.js) .steps__list::before {
    PRICING
    ========================================================= */
 .pricing { display: grid; gap: 16px; }
-@media (min-width: 980px) { .pricing { grid-template-columns: 1.5fr 1fr; gap: 20px; align-items: stretch; } }
+@media (min-width: 980px) { .pricing { grid-template-columns: minmax(0, 880px); justify-content: center; gap: 20px; align-items: stretch; } }
 .plan { border-radius: var(--r-lg); padding: 26px; display: flex; flex-direction: column; align-items: flex-start; }
 @media (min-width: 720px) { .plan { padding: 40px; } }
 .plan h3 { font-size: clamp(1.5rem, 3vw, 2rem); font-weight: 800; letter-spacing: -.03em; margin-bottom: 12px; }
@@ -628,18 +628,6 @@ html:not(.js) .steps__list::before {
 .plan > p + p { margin-top: 12px; }
 .plan .btn { margin-top: 28px; }
 .plan--main { background: var(--stone); border: 1px solid var(--line); }
-.plan--pilot { background: var(--ink); color: var(--on-dark); }
-.plan--pilot h3 { color: var(--stone); }
-.plan--pilot > p { color: var(--muted-dark); }
-.plan--pilot .btn--outline { color: var(--stone); border-color: rgba(247,246,242,.4); margin-top: auto; }
-.plan--pilot .btn--outline:hover { background: var(--stone); color: var(--ink); }
-.plan--pilot > p:last-of-type { margin-bottom: 28px; }
-.pilot-how { width: 100%; padding-top: 22px; border-top: 1px solid var(--line-dark-2); margin-bottom: 32px; }
-.pilot-how h4 { font-size: 1rem; font-weight: 700; color: var(--stone); margin-bottom: 14px; }
-.pilot-how .ticks { font-size: .9375rem; }
-.pilot-how .ticks li + li { margin-top: 16px; }
-.pilot-how .ticks b { display: block; font-weight: 700; color: var(--stone); }
-.pilot-how .ticks span { display: block; margin-top: 2px; color: var(--muted-dark); font-size: .875rem; line-height: 1.5; }
 .pills { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
 .pills li { font-size: .875rem; font-weight: 500; padding: 7px 13px; border-radius: 999px; background: var(--white); border: 1px solid var(--line); color: var(--spruce); }
 .plan__cols { display: grid; gap: 26px; width: 100%; padding-top: 26px; border-top: 1px solid var(--line); }
