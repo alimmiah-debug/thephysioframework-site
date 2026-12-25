@@ -376,6 +376,7 @@
             </div>
             <h3>24/7 AI call answering</h3>
             <p>Calls are answered in the evening, at weekends and while you're treating. The assistant can take details, answer approved questions and help people book.</p>
+            <a class="tile__more" href="ai-receptionist-for-physio-clinics.html">More about our AI receptionist for physio clinics</a>
           </article>
 
           <!-- 2. Missed-call text-back -->
@@ -387,6 +388,7 @@
             </div>
             <h3>Instant missed-call text-back</h3>
             <p>If a call does go unanswered, the caller gets a friendly text within seconds, so they have a simple way to carry on.</p>
+            <a class="tile__more" href="missed-call-text-back-for-physio-clinics.html">More about missed-call text-back for physio clinics</a>
           </article>
 
           <!-- 3. Calendar booking -->
@@ -403,6 +405,7 @@
             </div>
             <h3>Calendar booking and SMS hand-off</h3>
             <p>Books straight into your diary where your software allows it, or sends your own booking link by text and hands over to your team. It can also reply to Instagram DMs and book from there.</p>
+            <a class="tile__more" href="instagram-dm-booking-for-physio-clinics.html">More about Instagram DM booking for physio clinics</a>
           </article>
 
           <!-- 4. Reminders -->
@@ -686,24 +689,12 @@
 
         <div class="ghl-form">
           <div class="ghl-form__frame">
-            <iframe
-              src="https://api.leadconnectorhq.com/widget/form/2dSzlgaCX0Ii5nRp2kTX"
-              style="width:100%;height:100%;border:none;border-radius:12px"
-              id="inline-2dSzlgaCX0Ii5nRp2kTX"
-              data-layout="{'id':'INLINE'}"
-              data-trigger-type="alwaysShow"
-              data-trigger-value=""
-              data-activation-type="alwaysActivated"
-              data-activation-value=""
-              data-deactivation-type="neverDeactivate"
-              data-deactivation-value=""
-              data-form-name="PF - Free clinic audit request"
-              data-height="1100"
-              data-layout-iframe-id="inline-2dSzlgaCX0Ii5nRp2kTX"
-              data-form-id="2dSzlgaCX0Ii5nRp2kTX"
-              title="Free clinic audit request form"
-            ></iframe>
-            <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+            <!-- Click-to-load facade. form-facade.js swaps this for the GoHighLevel form when asked. -->
+            <div class="ghl-form__facade" id="audit-form-facade">
+              <p class="ghl-form__facade-text">The audit request form is provided by GoHighLevel. It loads when you choose to open it.</p>
+              <button type="button" class="btn btn--primary" id="audit-form-load">Show the audit request form</button>
+              <p class="ghl-form__fallback" id="audit-form-fallback">Or <a href="https://api.leadconnectorhq.com/widget/form/2dSzlgaCX0Ii5nRp2kTX" target="_blank" rel="noopener">open the audit request form in a new tab</a>, or email <a href="mailto:alim.miah@thephysioframework.com">alim.miah@thephysioframework.com</a>.</p>
+            </div>
           </div>
           <noscript>
             <p class="ghl-form__fallback">If the form does not load, <a href="https://api.leadconnectorhq.com/widget/form/2dSzlgaCX0Ii5nRp2kTX" target="_blank" rel="noopener">open the audit request form in a new tab</a>, or email <a href="mailto:alim.miah@thephysioframework.com">alim.miah@thephysioframework.com</a>.</p>
@@ -732,6 +723,9 @@
             <li><a href="#features">Features</a></li>
             <li><a href="#who">Who it's for</a></li>
             <li><a href="services.html">Services</a></li>
+            <li><a href="ai-receptionist-for-physio-clinics.html">AI receptionist</a></li>
+            <li><a href="missed-call-text-back-for-physio-clinics.html">Missed-call text-back</a></li>
+            <li><a href="instagram-dm-booking-for-physio-clinics.html">Instagram DM booking</a></li>
           </ul>
         </nav>
         <nav class="footer__links" aria-label="More">
@@ -763,5 +757,6 @@
   <script src="assets/js/lenis.min.js" defer></script>
   <script src="motion.js" defer></script>
   <script src="calculator.js" defer></script>
+  <script src="form-facade.js" defer></script>
 </body>
 </html>

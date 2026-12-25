@@ -1,0 +1,32 @@
+# The Physio Framework
+
+> The Physio Framework is a done-for-you AI front desk for UK private physiotherapy clinics. It answers calls 24/7, texts back missed calls, replies to Instagram DMs and books appointments, and sends reminders and Google review requests. It is built and run on GoHighLevel, alongside the clinic's practice software. It handles admin and booking only and never gives clinical advice. The AI always says it is an AI assistant.
+
+The Physio Framework is a trading name of The Elevate Framework Ltd, registered in England and Wales. Pricing is agreed upfront after a free 15-minute clinic audit, with an exact written quote. No prices are published.
+
+## Pages
+
+- [Home](https://thephysioframework.com/): what the AI front desk does, how it works, who it is for, and the free clinic audit request form
+- [Services](https://thephysioframework.com/services.html): call answering, missed-call text-back, Instagram DM replies, booking, reminders, review requests, and UK GDPR and clinical-safety guardrails
+- [FAQ](https://thephysioframework.com/faq.html): the free audit, who it is for, AI disclosure, practice software, Instagram and TikTok
+- [AI receptionist for physio clinics](https://thephysioframework.com/ai-receptionist-for-physio-clinics.html): 24/7 call answering for UK private physio clinics
+- [Missed-call text-back for physio clinics](https://thephysioframework.com/missed-call-text-back-for-physio-clinics.html)
+- [Instagram DM booking for physio clinics](https://thephysioframework.com/instagram-dm-booking-for-physio-clinics.html)
+
+## Key facts
+
+- Instagram DMs: supported for clinics with an Instagram Business or Creator account, within Instagram's 24-hour messaging window.
+- TikTok DMs: not supported in the UK. A booking link in the TikTok bio can be used instead.
+- Practice software: works alongside software such as Cliniko, Jane or TM3. Depending on the software, bookings go straight into the diary or the assistant sends the clinic's booking link.
+- Not affiliated with the NHS.
+
+## Contact
+
+- Free clinic audit: https://thephysioframework.com/#book
+- Email: alim.miah@thephysioframework.com
+- Instagram: https://www.instagram.com/thephysioframework_/
+
+## Legal
+
+- [Privacy Notice](https://thephysioframework.com/privacy.html)
+- [Cookie Notice](https://thephysioframework.com/cookies.html)
