@@ -916,3 +916,40 @@ html:not(.js) .steps__list::before {
 .legal .example-text figcaption { font-family: var(--f-mono); font-weight: 500; font-size: .8125rem; color: var(--muted); }
 .faq__body p + p { margin-top: 10px; }
 .book__copy .btn { margin-top: 28px; }
+
+/* ---------- Client-journey fixes ---------- */
+/* Hero: short paragraph on mobile, full paragraph from 720px. Only one is displayed (and read) at a time. */
+.hero__lead--full { display: none; }
+@media (min-width: 720px) {
+  .hero__lead--full { display: block; }
+  .hero__lead--short { display: none; }
+}
+.hero__note { margin-top: 14px; max-width: 34rem; font-size: .875rem; line-height: 1.55; color: #C5D5D4; }
+
+/* Guarantee callout: short lead-in above the full wording */
+.callout__lead { margin: 6px 0 8px; font-weight: 700; color: var(--ink); }
+
+/* FAQ: text link inside an answer */
+.faq__more { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.faq__more:hover { color: var(--spruce); }
+
+/* Booking: short audit detail paragraph, sits close under the intro paragraph */
+.book__copy > .book__detail { margin-top: -12px; font-size: 1rem; }
+
+/* Booking: "What happens next" strip */
+.next-steps { margin-top: 28px; padding: 20px; max-width: 32rem; border-radius: var(--r-md); background: rgba(247, 246, 242, .06); border: 1px solid var(--line-dark-2); }
+@media (min-width: 720px) { .next-steps { padding: 24px; } }
+.next-steps__title { color: var(--stone); font-size: 1.0625rem; font-weight: 700; letter-spacing: -.01em; margin-bottom: 14px; }
+.next-steps__list { counter-reset: step; }
+.next-steps__list li { counter-increment: step; position: relative; padding-left: 40px; min-height: 28px; color: var(--on-dark); font-size: 1rem; line-height: 1.5; }
+.next-steps__list li + li { margin-top: 12px; }
+.next-steps__list li::before {
+  content: counter(step); position: absolute; left: 0; top: -1px; width: 28px; height: 28px; border-radius: 50%;
+  display: grid; place-items: center; border: 1.5px solid var(--sage); color: var(--sage);
+  font-family: var(--f-mono); font-size: .8125rem; font-weight: 500;
+}
+
+/* Services page: closing links as plain text links, not buttons */
+.legal-cross--links { gap: 4px 28px; }
+.legal-cross__link { display: inline-flex; align-items: center; min-height: 44px; color: var(--teal); font-weight: 700; text-decoration: underline; text-underline-offset: 4px; }
+.legal-cross__link:hover { color: var(--spruce); }
